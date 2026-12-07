@@ -1,0 +1,12 @@
+Write an executive summary of this marketing campaign performance.
+
+REQUIREMENTS:
+- Maximum 200 words (aim for 150-180). Plain paragraphs, no headings.
+- Name the best campaigns (lowest cost per conversion) and the worst campaigns
+  (highest cost per conversion) by campaign_id, quoting their numbers exactly as given.
+- Mention campaigns that spent money but had zero conversions (their cost per conversion is "N/A").
+- Mention which channel looks strongest and which weakest, using the channel table.
+- Do not calculate anything new. Do not guarantee future results.
+
+DATA (pre-computed by pandas):
+{{DATA}}

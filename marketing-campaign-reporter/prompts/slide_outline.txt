@@ -1,0 +1,11 @@
+Create a 5-slide outline for a campaign performance review meeting.
+
+REQUIREMENTS:
+- EXACTLY 5 slides. Each starts with a heading in the form "## Slide N: <title>".
+- Under each heading give 3-4 short bullets. Use only numbers given in the data, quoted exactly.
+- Suggested flow: 1) Overall performance snapshot, 2) Channel comparison,
+  3) Best campaigns, 4) Underperformers and wasted spend, 5) Recommendations and next steps.
+- Do not calculate new metrics. Mark recommendations as suggestions.
+
+DATA (pre-computed by pandas):
+{{DATA}}

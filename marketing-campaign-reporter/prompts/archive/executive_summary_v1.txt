@@ -1,0 +1,4 @@
+Write an executive summary (max 200 words) of the best and worst campaigns.
+
+DATA (pre-computed by pandas):
+{{DATA}}

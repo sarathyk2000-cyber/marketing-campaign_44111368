@@ -1,0 +1,14 @@
+Recommend budget shifts between channels.
+
+REQUIREMENTS:
+- Give 3 to 5 recommendations as a numbered list.
+- Each item: "Move budget FROM <channel> TO <channel>" (or "Hold <channel>"), followed by a
+  one-sentence reason that cites the exact figures from the channel table (cost per conversion,
+  conversion rate, spend share).
+- Do NOT invent exact rupee amounts or percentages to move; describe direction and relative size
+  only (e.g. "a modest shift", "a significant shift").
+- If a channel's metric is "N/A", say the data is insufficient instead of guessing.
+- End with one line: "These are suggestions based on historical data, not guarantees."
+
+DATA (pre-computed by pandas):
+{{DATA}}
